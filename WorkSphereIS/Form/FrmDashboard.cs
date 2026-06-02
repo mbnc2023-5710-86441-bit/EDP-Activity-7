@@ -47,7 +47,7 @@ namespace WorkSphereIS.Forms
             pnlSidebar = new Panel
             {
                 Bounds = new Rectangle(0, 0, 220, 760),
-                BackColor = Color.FromArgb(15, 23, 42)
+                BackColor = Color.FromArgb(21, 0, 25)
             };
             Controls.Add(pnlSidebar);
 
